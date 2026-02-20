@@ -1,5 +1,11 @@
 # @hyperdx/api
 
+## 2.18.0
+
+### Patch Changes
+
+- 18e96904: fix: update required fields in our spec
+
 ## 2.17.0
 
 ### Patch Changes

@@ -1,5 +1,13 @@
 # @hyperdx/app
 
+## 2.18.0
+
+### Patch Changes
+
+- ec54757e: feat: Add confirm dialog when closing tile editor w/ changes
+- fa2424da: fix: correct generated favicons for HyperDX and ClickStack
+- 5988850a: fix: Prevent sampled events error when HAVING clause is specified
+
 ## 2.17.0
 
 ### Minor Changes
